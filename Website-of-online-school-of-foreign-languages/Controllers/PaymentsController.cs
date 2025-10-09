@@ -1,7 +1,10 @@
-﻿using Microsoft.AspNetCore.Identity;
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using Website_of_online_school_of_foreign_languages.Models;
+using Website_of_online_school_of_foreign_languages.Data;
+using Website_of_online_school_of_foreign_languages.Services;
 using Website_of_online_school_of_foreign_languages.ViewModels;
 using System.Threading.Tasks;
 
